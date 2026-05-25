@@ -17,7 +17,7 @@ TARGET_DEPTH = 3（当前版本默认为3层）<br>
 RECURSIVE_COMPRESS = True<br>
 分页显示文件夹列表时的单页数量<br>
 PAGE_SIZE = 100<br>
-
+<br>
 "add": "a",                  # 核心指令<br>
 "recursive": "-r",           # 递归处理子目录，None=不递归（注意：外部有RECURSIVE_COMPRESS开关，此处应保持一致）<br>
 "delete_source": "-df",      # 压缩完成后删除源文件，None=不删除<br>
@@ -30,7 +30,6 @@ PAGE_SIZE = 100<br>
 "progress_detail": "-idv",    # 显示详细的压缩进度信息，None=不显示<br>
 <br>
 <br>
-
-# 延迟重试配置（文件系统刷新延迟）<br>
+延迟重试配置（文件系统刷新延迟）<br>
 RETRY_MAX = 0       # 最大重试次数（0=不重试）<br>
 RETRY_DELAY = 1.0   # 重试间隔时间（秒）<br>
