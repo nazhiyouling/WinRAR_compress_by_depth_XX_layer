@@ -18,16 +18,16 @@ RECURSIVE_COMPRESS = True<br>
 分页显示文件夹列表时的单页数量<br>
 PAGE_SIZE = 100<br>
 
-    "add": "a",                  # 核心指令<br>
-    "recursive": "-r",           # 递归处理子目录，None=不递归（注意：外部有RECURSIVE_COMPRESS开关，此处应保持一致）<br>
-    "delete_source": "-df",      # 压缩完成后删除源文件，None=不删除<br>
-    "recovery_record": "-rr10",  # 添加10%恢复记录，None=不添加<br>
-    "compress_level": "-m3",     # 压缩级别，None=默认<br>
-    "dict_size": "-md32m",       # 字典大小，None=不指定<br>
-    "encrypt_filename": "-hp",   # 加密压缩包内文件名，None=不加密文件名<br>
-    "exclude_base_path": "-ep1", # 排除压缩包内的基本路径，None=保留完整路径<br>
-    "progress_percent": "-idp",   # 显示压缩进度百分比，None=不显示<br>
-    "progress_detail": "-idv",    # 显示详细的压缩进度信息，None=不显示<br>
+"add": "a",                  # 核心指令<br>
+"recursive": "-r",           # 递归处理子目录，None=不递归（注意：外部有RECURSIVE_COMPRESS开关，此处应保持一致）<br>
+"delete_source": "-df",      # 压缩完成后删除源文件，None=不删除<br>
+"recovery_record": "-rr10",  # 添加10%恢复记录，None=不添加<br>
+"compress_level": "-m3",     # 压缩级别，None=默认<br>
+"dict_size": "-md32m",       # 字典大小，None=不指定<br>
+"encrypt_filename": "-hp",   # 加密压缩包内文件名，None=不加密文件名<br>
+"exclude_base_path": "-ep1", # 排除压缩包内的基本路径，None=保留完整路径<br>
+"progress_percent": "-idp",   # 显示压缩进度百分比，None=不显示<br>
+"progress_detail": "-idv",    # 显示详细的压缩进度信息，None=不显示<br>
 <br>
 <br>
 
