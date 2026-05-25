@@ -1,0 +1,2 @@
+# WinRAR_compress_by_depth_XX_layer
+WinRAR指定参数压缩Python脚本【手动指定层数版】
